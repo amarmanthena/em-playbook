@@ -1,5 +1,9 @@
 # em-playbook
 
+[![ci](https://github.com/amarmanthena/em-playbook/actions/workflows/ci.yml/badge.svg)](https://github.com/amarmanthena/em-playbook/actions/workflows/ci.yml)
+[![release](https://img.shields.io/github/v/release/amarmanthena/em-playbook)](https://github.com/amarmanthena/em-playbook/releases)
+[![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+
 The practices I use to run distributed engineering teams, written down so a team can adopt them, argue with them,
 and change them. Plus a small tool that measures delivery with the four DORA metrics from GitHub data.
 
